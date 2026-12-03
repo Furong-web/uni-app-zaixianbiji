@@ -1,3 +1,15 @@
 *.log
 .DS_Store
 system-commandline-sentinel-files/
+
+# 本地密钥与环境文件（禁止提交）
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*.p12
+*.pfx
+.npmrc
+credentials*.json
+service-account*.json
