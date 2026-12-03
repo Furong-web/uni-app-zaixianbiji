@@ -1,0 +1,13 @@
+{
+    "bsonType": "object",
+    "required": ["note_id", "user_id"],
+    "permission": { "read": false, "create": false, "update": false, "delete": false },
+    "properties": {
+        "note_id": { "bsonType": "string", "description": "笔记ID" },
+        "user_id": { "bsonType": "string", "description": "收藏用户ID" },
+        "created_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } }
+    },
+    "index": [
+        { "IndexName": "fav_note_user", "IndexContent": { "note_id": 1, "user_id": 1 }, "MgoIsUnique": true }
+    ]
+}

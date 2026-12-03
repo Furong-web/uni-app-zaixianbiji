@@ -1,0 +1,24 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "title"],
+    "permission": { "read": false, "create": false, "update": false, "delete": false },
+    "properties": {
+        "user_id": { "bsonType": "string", "description": "用户ID" },
+        "title": { "bsonType": "string", "description": "笔记标题", "trim": "both", "maxLength": 200 },
+        "content": { "bsonType": "string", "description": "笔记正文或绘画JSON数据", "trim": "both" },
+        "is_public": { "bsonType": "bool", "description": "是否公开", "defaultValue": false },
+        "is_drawing": { "bsonType": "bool", "description": "是否为绘画笔记", "defaultValue": false },
+        "watermarked": { "bsonType": "bool", "description": "是否带水印（普通用户强制）", "defaultValue": false },
+        "audit_status": { "bsonType": "int", "description": "0-待审核 1-通过 2-驳回 3-下架", "defaultValue": 0 },
+        "audit_comment": { "bsonType": "string", "description": "审核意见" },
+        "like_count": { "bsonType": "int", "description": "点赞数", "defaultValue": 0 },
+        "comment_count": { "bsonType": "int", "description": "评论数", "defaultValue": 0 },
+        "favorite_count": { "bsonType": "int", "description": "收藏数", "defaultValue": 0 },
+        "share_count": { "bsonType": "int", "description": "分享数", "defaultValue": 0 },
+        "cover_image": { "bsonType": "string", "description": "封面图云存储URL" },
+        "video_url": { "bsonType": "string", "description": "关联视频链接（抖音视频）" },
+        "tags": { "bsonType": "array", "description": "标签", "arrayType": "string" },
+        "created_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } },
+        "updated_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } }
+    }
+}

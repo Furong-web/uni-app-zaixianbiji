@@ -1,0 +1,12 @@
+{
+    "bsonType": "object",
+    "required": ["note_id", "operator_id", "action"],
+    "permission": { "read": false, "create": false, "update": false, "delete": false },
+    "properties": {
+        "note_id": { "bsonType": "string", "description": "笔记ID" },
+        "operator_id": { "bsonType": "string", "description": "操作人ID" },
+        "action": { "bsonType": "string", "description": "publish/update/takedown/review", "enum": ["publish", "update", "takedown", "review"] },
+        "detail": { "bsonType": "string", "description": "操作详情" },
+        "created_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "bsonType": "object",
+    "required": ["note_id", "user_id", "content"],
+    "permission": { "read": false, "create": false, "update": false, "delete": false },
+    "properties": {
+        "note_id": { "bsonType": "string", "description": "笔记ID" },
+        "user_id": { "bsonType": "string", "description": "评论用户ID" },
+        "content": { "bsonType": "string", "description": "评论内容", "trim": "both", "maxLength": 500 },
+        "is_hidden": { "bsonType": "bool", "description": "是否被审核隐藏", "defaultValue": false },
+        "created_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } }
+    }
+}

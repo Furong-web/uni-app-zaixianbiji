@@ -1,0 +1,20 @@
+{
+    "bsonType": "object",
+    "required": ["username", "password"],
+    "permission": { "read": false, "create": false, "update": false, "delete": false },
+    "properties": {
+        "username": { "bsonType": "string", "description": "用户名", "trim": "both", "maxLength": 50 },
+        "password": { "bsonType": "string", "description": "密码MD5", "trim": "none" },
+        "nickname": { "bsonType": "string", "description": "昵称", "trim": "both", "maxLength": 50 },
+        "avatar": { "bsonType": "string", "description": "头像URL" },
+        "toutiao_openid": { "bsonType": "string", "description": "抖音openid", "trim": "both" },
+        "role": { "bsonType": "string", "description": "user/auditor/admin", "enum": ["user", "auditor", "admin"], "defaultValue": "user" },
+        "is_vip": { "bsonType": "bool", "description": "是否VIP", "defaultValue": false },
+        "vip_expire": { "bsonType": "timestamp", "description": "VIP到期时间" },
+        "bio": { "bsonType": "string", "description": "个人简介", "maxLength": 200 },
+        "storage_used": { "bsonType": "int", "description": "已用存储(byte)", "defaultValue": 0 },
+        "storage_limit": { "bsonType": "int", "description": "存储上限(byte), VIP=-1无限", "defaultValue": 52428800 },
+        "token": { "bsonType": "string", "description": "登录凭证" },
+        "created_at": { "bsonType": "timestamp", "forceDefaultValue": { "$env": "now" } }
+    }
+}
