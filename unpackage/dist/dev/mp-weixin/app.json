@@ -1,0 +1,53 @@
+{
+  "pages": [
+    "pages/guide/guide",
+    "pages/feature/paint/paint",
+    "pages/feature/note/note",
+    "pages/feature/community/community",
+    "pages/index/index",
+    "pages/draw/draw",
+    "pages/note/index",
+    "pages/note/note",
+    "pages/note/create",
+    "pages/profile/profile",
+    "pages/login/login",
+    "pages/register/register",
+    "pages/membership/membership",
+    "pages/search/search",
+    "pages/webview/webview",
+    "pages/audit/audit"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "创意笔记",
+    "navigationBarBackgroundColor": "#FFD700",
+    "backgroundColor": "#FFD700"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FF8C00",
+    "borderStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "灵感",
+        "iconPath": "static/images/tab-home.svg",
+        "selectedIconPath": "static/images/tab-home-active.svg"
+      },
+      {
+        "pagePath": "pages/note/index",
+        "text": "笔记",
+        "iconPath": "static/images/tab-note.svg",
+        "selectedIconPath": "static/images/tab-note-active.svg"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/images/tab-profile.svg",
+        "selectedIconPath": "static/images/tab-profile-active.svg"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

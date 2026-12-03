@@ -1,0 +1,57 @@
+
+.paint-page.data-v-fdae3c10 {
+  background: linear-gradient(180deg, #FFF5E6 0%, #FFD700 100%);
+  min-height: 100vh;
+  padding-bottom: 60rpx;
+}
+.header.data-v-fdae3c10 {
+  display: flex; align-items: center; padding: 20rpx 24rpx; background: transparent;
+}
+.back-btn.data-v-fdae3c10 { font-size: 30rpx; color: #333; padding: 8rpx 0; margin-right: 20rpx;
+}
+.header-title.data-v-fdae3c10 { font-size: 34rpx; font-weight: bold; color: #1a1a1a;
+}
+.hero-section.data-v-fdae3c10 { text-align: center; padding: 40rpx 40rpx 50rpx;
+}
+.hero-icon.data-v-fdae3c10 { font-size: 120rpx; animation: float-fdae3c10 2s ease-in-out infinite;
+}
+@keyframes float-fdae3c10 {
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20rpx)}
+}
+.hero-title.data-v-fdae3c10 { font-size: 44rpx; font-weight: bold; color: #1a1a1a; margin: 20rpx 0 12rpx;
+}
+.hero-desc.data-v-fdae3c10 { font-size: 26rpx; color: #666;
+}
+.preview-section.data-v-fdae3c10 { padding: 0 30rpx; margin-bottom: 30rpx;
+}
+.preview-title.data-v-fdae3c10 { font-size: 30rpx; font-weight: bold; margin-bottom: 20rpx;
+}
+.preview-grid.data-v-fdae3c10 { display: grid; grid-template-columns: 1fr 1fr; gap: 16rpx;
+}
+.preview-item.data-v-fdae3c10 { background: #fff; border-radius: 20rpx; padding: 24rpx; text-align: center; box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+}
+.preview-draw.data-v-fdae3c10 { height: 140rpx; display: flex; align-items: center; justify-content: center; gap: 8rpx; margin-bottom: 12rpx;
+}
+.draw-stroke.data-v-fdae3c10 { width: 60%; height: 8rpx; border-radius: 4rpx; position: absolute;
+}
+.preview-item.data-v-fdae3c10 { position: relative; overflow: hidden;
+}
+.draw-stroke.data-v-fdae3c10 { position: relative; width: 50%; height: 8rpx; border-radius: 4rpx;
+}
+.preview-label.data-v-fdae3c10 { font-size: 26rpx; color: #666;
+}
+.features-section.data-v-fdae3c10 { padding: 0 30rpx; margin-bottom: 40rpx;
+}
+.feature-item.data-v-fdae3c10 { display: flex; align-items: center; gap: 16rpx; background: #fff; border-radius: 16rpx; padding: 24rpx; margin-bottom: 12rpx; box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.04);
+}
+.fi-icon.data-v-fdae3c10 { font-size: 36rpx;
+}
+.fi-text.data-v-fdae3c10 { font-size: 28rpx; color: #333;
+}
+.start-btn.data-v-fdae3c10 {
+  margin: 0 30rpx; height: 96rpx; line-height: 96rpx;
+  background: linear-gradient(135deg, #FF6B6B, #FF8C00);
+  color: #fff; border-radius: 48rpx; font-size: 34rpx; font-weight: bold;
+  border: none; box-shadow: 0 8rpx 24rpx rgba(255,107,107,0.3);
+}

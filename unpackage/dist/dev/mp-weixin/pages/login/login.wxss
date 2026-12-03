@@ -1,0 +1,140 @@
+
+.container.data-v-e4e4508d {
+  display: flex; justify-content: center; align-items: center;
+  min-height: 100vh; padding: 40rpx;
+  background: linear-gradient(160deg, #FFF8E7 0%, #FFE8B0 50%, #FFD580 100%);
+  position: relative; overflow: hidden;
+}
+.tape.data-v-e4e4508d {
+  position: absolute; width: 80rpx; height: 28rpx;
+  background: rgba(255,255,255,0.5); border: 1rpx solid rgba(200,200,200,0.2);
+  pointer-events: none;
+}
+.tape-1.data-v-e4e4508d { top: 20rpx; left: 60rpx; transform: rotate(-5deg);
+}
+.tape-2.data-v-e4e4508d { bottom: 40rpx; right: 60rpx; transform: rotate(3deg);
+}
+.brush-stroke.data-v-e4e4508d {
+  position: absolute; pointer-events: none;
+}
+.stroke-1.data-v-e4e4508d {
+  width: 200rpx; height: 14rpx; top: 200rpx; right: 20rpx;
+  background: linear-gradient(90deg, #FF6B6B, transparent);
+  border-radius: 7rpx; transform: rotate(-20deg); opacity: 0.2;
+}
+.login-card.data-v-e4e4508d {
+  width: 100%; max-width: 600rpx; background: #fff;
+  border-radius: 32rpx; padding: 70rpx 50rpx 60rpx;
+  box-shadow: 0 12rpx 48rpx rgba(0,0,0,0.08);
+  text-align: center; position: relative; z-index: 2;
+}
+.logo-area.data-v-e4e4508d { margin-bottom: 48rpx;
+}
+.logo-icon.data-v-e4e4508d { font-size: 80rpx; margin-bottom: 20rpx;
+}
+.app-name.data-v-e4e4508d { font-size: 48rpx; font-weight: bold; color: #2d1f00; margin-bottom: 8rpx;
+}
+.app-desc.data-v-e4e4508d { font-size: 26rpx; color: #8a7a40;
+}
+.highlights.data-v-e4e4508d { display: flex; flex-direction: column; gap: 16rpx; margin-bottom: 48rpx; padding: 0 20rpx;
+}
+.highlight-item.data-v-e4e4508d { display: flex; align-items: center; gap: 16rpx; padding: 20rpx 24rpx; background: #FFF8F0; border-radius: 16rpx; border-left: 6rpx solid #FFD700;
+}
+.hl-icon.data-v-e4e4508d { font-size: 32rpx;
+}
+.hl-text.data-v-e4e4508d { font-size: 28rpx; color: #555;
+}
+
+/* 抖音一键登录 */
+.btn-douyin.data-v-e4e4508d {
+  display: flex; align-items: center; justify-content: center;
+  height: 96rpx; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 48rpx; border: none; padding: 0; margin-bottom: 28rpx;
+  box-shadow: 0 6rpx 24rpx rgba(26,26,46,0.25); width: 100%;
+}
+.btn-douyin[disabled].data-v-e4e4508d { opacity: 0.7;
+}
+.btn-icon.data-v-e4e4508d { font-size: 36rpx; margin-right: 12rpx;
+}
+.btn-text.data-v-e4e4508d { font-size: 32rpx; color: #fff; font-weight: 500;
+}
+
+/* 模拟登录（H5） */
+.mock-section.data-v-e4e4508d {
+  border: 2rpx dashed #FFD700;
+  border-radius: 20rpx;
+  padding: 30rpx 24rpx;
+  margin-bottom: 28rpx;
+  background: #FFFAF0;
+}
+.mock-label.data-v-e4e4508d { font-size: 26rpx; font-weight: bold; color: #E17055; margin-bottom: 20rpx;
+}
+.mock-input-wrap.data-v-e4e4508d {
+  display: flex; align-items: center; gap: 16rpx;
+  background: #fff; border: 1rpx solid #e5e5e5; border-radius: 12rpx;
+  padding: 0 16rpx; margin-bottom: 16rpx;
+}
+.mock-input-label.data-v-e4e4508d { font-size: 28rpx; color: #666; flex-shrink: 0;
+}
+.mock-input.data-v-e4e4508d { flex: 1; height: 80rpx; font-size: 28rpx;
+}
+.btn-mock.data-v-e4e4508d {
+  width: 100%; height: 80rpx; line-height: 80rpx;
+  background: linear-gradient(135deg, #FF8C00, #FFD700);
+  color: #fff; border-radius: 40rpx; font-size: 30rpx; font-weight: bold;
+  border: none; margin-top: 8rpx; box-shadow: 0 4rpx 16rpx rgba(255,140,0,0.2);
+}
+.btn-mock[disabled].data-v-e4e4508d { opacity: 0.6;
+}
+.mock-role-wrap.data-v-e4e4508d { margin-bottom: 16rpx;
+}
+.mock-role-label.data-v-e4e4508d { font-size: 24rpx; color: #E17055; margin-bottom: 12rpx; display: block;
+}
+.mock-role-options.data-v-e4e4508d { display: flex; gap: 12rpx;
+}
+.mock-role-option.data-v-e4e4508d {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4rpx;
+  padding: 16rpx 8rpx; border-radius: 14rpx; border: 2rpx solid #e5e5e5;
+  background: #fff; transition: all 0.2s;
+}
+.mock-role-option.active.data-v-e4e4508d {
+  border-color: #FF8C00; background: #FFF8F0; box-shadow: 0 2rpx 12rpx rgba(255,140,0,0.1);
+}
+.role-icon.data-v-e4e4508d { font-size: 32rpx;
+}
+.role-text.data-v-e4e4508d { font-size: 22rpx; color: #666;
+}
+.mock-role-option.active .role-text.data-v-e4e4508d { color: #FF8C00; font-weight: bold;
+}
+.mock-hint.data-v-e4e4508d { font-size: 22rpx; color: #ccc; margin-top: 12rpx;
+}
+
+/* 协议 */
+.agreement.data-v-e4e4508d { font-size: 22rpx; color: #ccc;
+}
+.agreement .link.data-v-e4e4508d { color: #999;
+}
+
+/* 添加到桌面弹窗 */
+.modal-overlay.data-v-e4e4508d { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 999;
+}
+.modal-card.data-v-e4e4508d { width: 560rpx; background: #fff; border-radius: 28rpx; padding: 60rpx 40rpx 40rpx; text-align: center; animation: modalIn-e4e4508d 0.3s ease;
+}
+@keyframes modalIn-e4e4508d {
+from { transform: scale(0.8); opacity: 0;
+}
+to { transform: scale(1); opacity: 1;
+}
+}
+.modal-icon.data-v-e4e4508d { font-size: 72rpx; margin-bottom: 20rpx;
+}
+.modal-title.data-v-e4e4508d { font-size: 36rpx; font-weight: bold; color: #1a1a1a; margin-bottom: 16rpx;
+}
+.modal-desc.data-v-e4e4508d { font-size: 28rpx; color: #666; line-height: 1.6; margin-bottom: 40rpx;
+}
+.modal-actions.data-v-e4e4508d { display: flex; flex-direction: column; gap: 20rpx;
+}
+.btn-add.data-v-e4e4508d { height: 88rpx; line-height: 88rpx; background: linear-gradient(135deg, #FF8C00, #FFD700); color: #fff; border-radius: 44rpx; font-size: 32rpx; font-weight: 500; border: none; box-shadow: 0 4rpx 12rpx rgba(255,140,0,0.3);
+}
+.btn-skip.data-v-e4e4508d { height: 80rpx; line-height: 80rpx; background: transparent; color: #999; font-size: 28rpx; border: none;
+}

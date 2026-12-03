@@ -1,0 +1,64 @@
+
+.note-page.data-v-08d35be9 {
+  background: linear-gradient(180deg, #F0FFF4 0%, #FFD700 100%);
+  min-height: 100vh;
+  padding-bottom: 60rpx;
+}
+.header.data-v-08d35be9 {
+  display: flex; align-items: center; padding: 20rpx 24rpx; background: transparent;
+}
+.back-btn.data-v-08d35be9 { font-size: 30rpx; color: #333; padding: 8rpx 0; margin-right: 20rpx;
+}
+.header-title.data-v-08d35be9 { font-size: 34rpx; font-weight: bold; color: #1a1a1a;
+}
+.hero-section.data-v-08d35be9 { text-align: center; padding: 40rpx 40rpx 50rpx;
+}
+.hero-icon.data-v-08d35be9 { font-size: 120rpx;
+}
+.hero-title.data-v-08d35be9 { font-size: 44rpx; font-weight: bold; color: #1a1a1a; margin: 20rpx 0 12rpx;
+}
+.hero-desc.data-v-08d35be9 { font-size: 26rpx; color: #666;
+}
+.type-section.data-v-08d35be9 { padding: 0 30rpx; margin-bottom: 30rpx;
+}
+.type-card.data-v-08d35be9 {
+  display: flex; align-items: center; background: #fff; border-radius: 20rpx;
+  padding: 28rpx; margin-bottom: 16rpx; box-shadow: 0 4rpx 16rpx rgba(0,0,0,0.06);
+}
+.type-card.public.data-v-08d35be9 { border-left: 8rpx solid #4CAF50;
+}
+.type-card.private.data-v-08d35be9 { border-left: 8rpx solid #FF9800;
+}
+.type-card.video.data-v-08d35be9 { border-left: 8rpx solid #E91E63;
+}
+.type-icon.data-v-08d35be9 { font-size: 48rpx; margin-right: 20rpx;
+}
+.type-info.data-v-08d35be9 { flex: 1;
+}
+.type-name.data-v-08d35be9 { font-size: 30rpx; font-weight: bold; color: #1a1a1a; display: block; margin-bottom: 4rpx;
+}
+.type-desc.data-v-08d35be9 { font-size: 24rpx; color: #999;
+}
+.type-arrow.data-v-08d35be9 { font-size: 36rpx; color: #ccc;
+}
+.features-section.data-v-08d35be9 { padding: 0 30rpx; margin-bottom: 40rpx;
+}
+.section-label.data-v-08d35be9 { font-size: 30rpx; font-weight: bold; margin-bottom: 20rpx;
+}
+.feature-grid.data-v-08d35be9 { display: flex; flex-wrap: wrap; gap: 16rpx;
+}
+.feature-chip.data-v-08d35be9 {
+  display: flex; align-items: center; gap: 8rpx;
+  background: #fff; border-radius: 30rpx; padding: 16rpx 24rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.04);
+}
+.chip-icon.data-v-08d35be9 { font-size: 28rpx;
+}
+.chip-text.data-v-08d35be9 { font-size: 26rpx; color: #555;
+}
+.create-btn.data-v-08d35be9 {
+  margin: 0 30rpx; height: 96rpx; line-height: 96rpx;
+  background: linear-gradient(135deg, #4CAF50, #8BC34A);
+  color: #fff; border-radius: 48rpx; font-size: 34rpx; font-weight: bold;
+  border: none; box-shadow: 0 8rpx 24rpx rgba(76,175,80,0.3);
+}

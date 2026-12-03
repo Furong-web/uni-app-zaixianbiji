@@ -1,0 +1,196 @@
+
+.container.data-v-04b95c5c {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  position: relative;
+}
+.skip-btn.data-v-04b95c5c {
+  position: absolute;
+  top: 60rpx;
+  right: 40rpx;
+  font-size: 28rpx;
+  color: #666;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 12rpx 24rpx;
+  border-radius: 30rpx;
+  z-index: 10;
+}
+.swiper.data-v-04b95c5c {
+  height: 100vh;
+}
+.page.data-v-04b95c5c {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 80rpx 60rpx;
+  box-sizing: border-box;
+}
+
+/* 插图区域 */
+.illustration.data-v-04b95c5c {
+  width: 400rpx;
+  height: 400rpx;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 60rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* 画笔动画 */
+.paint-brushes.data-v-04b95c5c {
+  display: flex;
+  gap: 30rpx;
+}
+.brush.data-v-04b95c5c {
+  font-size: 80rpx;
+  animation: float-04b95c5c 2s ease-in-out infinite;
+}
+.brush-1.data-v-04b95c5c { animation-delay: 0s;
+}
+.brush-2.data-v-04b95c5c { animation-delay: 0.3s;
+}
+.brush-3.data-v-04b95c5c { animation-delay: 0.6s;
+}
+@keyframes float-04b95c5c {
+0%, 100% { transform: translateY(0);
+}
+50% { transform: translateY(-20rpx);
+}
+}
+.rainbow.data-v-04b95c5c {
+  position: absolute;
+  font-size: 120rpx;
+  opacity: 0.3;
+  bottom: 40rpx;
+  right: 40rpx;
+}
+
+/* 笔记卡片 */
+.note-cards.data-v-04b95c5c {
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+  width: 80%;
+}
+.note-card.data-v-04b95c5c {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+.note-card.public.data-v-04b95c5c {
+  border-left: 8rpx solid #4CAF50;
+}
+.note-card.private.data-v-04b95c5c {
+  border-left: 8rpx solid #FF9800;
+}
+.card-icon.data-v-04b95c5c {
+  font-size: 48rpx;
+}
+.card-text.data-v-04b95c5c {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 欢迎页 */
+.welcome-icon.data-v-04b95c5c {
+  font-size: 150rpx;
+  animation: bounce-04b95c5c 1s ease infinite;
+}
+@keyframes bounce-04b95c5c {
+0%, 100% { transform: scale(1);
+}
+50% { transform: scale(1.1);
+}
+}
+.sparkles.data-v-04b95c5c {
+  position: absolute;
+  font-size: 60rpx;
+  top: 60rpx;
+  right: 60rpx;
+  animation: twinkle-04b95c5c 1.5s ease-in-out infinite;
+}
+@keyframes twinkle-04b95c5c {
+0%, 100% { opacity: 1;
+}
+50% { opacity: 0.3;
+}
+}
+
+/* 标题 */
+.title.data-v-04b95c5c {
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-bottom: 40rpx;
+}
+
+/* 功能列表 */
+.features.data-v-04b95c5c {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+.feature-item.data-v-04b95c5c {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 24rpx 32rpx;
+  border-radius: 16rpx;
+}
+.feature-icon.data-v-04b95c5c {
+  font-size: 40rpx;
+}
+.feature-text.data-v-04b95c5c {
+  font-size: 30rpx;
+  color: #444;
+}
+
+/* 开始按钮 */
+.start-btn.data-v-04b95c5c {
+  margin-top: 60rpx;
+  width: 400rpx;
+  height: 96rpx;
+  line-height: 96rpx;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+  border-radius: 48rpx;
+  font-size: 34rpx;
+  font-weight: 500;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.2);
+}
+
+/* 指示器 */
+.indicators.data-v-04b95c5c {
+  position: absolute;
+  bottom: 80rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 16rpx;
+}
+.dot.data-v-04b95c5c {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+.dot.active.data-v-04b95c5c {
+  width: 40rpx;
+  border-radius: 8rpx;
+  background: #fff;
+}

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "新建笔记",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "note-form": "../../components/note-form/note-form"
+  }
+}
